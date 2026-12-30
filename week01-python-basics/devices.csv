@@ -1,0 +1,9 @@
+hostname,ip,vendor,site
+lon-core-01,10.1.1.1,cisco,London
+lon-core-02,10.1.1.2,cisco,London
+lon-fw-01,10.1.1.10,paloalto,London
+man-sw-01,10.2.1.1,arista,Manchester
+man-sw-02,10.2.1.2,arista,Manchester
+man-rtr-01,10.2.1.254,cisco,Manchester
+bir-sw-01,10.3.1.1,juniper,Birmingham
+bir-rtr-01,10.3.1.254,cisco,Birmingham
